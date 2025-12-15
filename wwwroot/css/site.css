@@ -1,0 +1,15 @@
+
+.hero-bg {
+    background: url(''../Photos/TheComrades.png') center/cover no-repeat;
+    min-height: 400px;  Adjust height as needed 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:white; /* Text color on the background */
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    padding: 5rem 1rem; /* Matches your original p-5 */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
